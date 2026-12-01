@@ -52,13 +52,13 @@ public class HyperdriveBlockEntity extends FusionReactorBlockEntity {
         HatchFlags hatchFlags = new HatchFlags.Builder().with(FLUID_INPUT, FLUID_OUTPUT, ENERGY_INPUT).build();
 
         return new ShapeTemplate.LayeredBuilder(MachineCasings.PLASMA_HANDLING_IRIDIUM, new String[][] {
-                { " HHH ", "HHHHH", "HHHHH", "HHHHH", "HHHHH", "HHHHH", " HHH " },
-                { "     ", "     ", "  C  ", " CPC ", "  C  ", "     ", "     " },
-                { "     ", "  C  ", " CPC ", "CPPPC", " CPC ", "  C  ", "     " },
-                { "     ", " CCC ", "CPPPC", "CPPPC", "CPPPC", " CCC ", "     " },
-                { "     ", "  C  ", " CPC ", "CPPPC", " CPC ", "  C  ", "     " },
-                { "     ", "     ", "  C  ", " CPC ", "  C  ", "     ", "     " },
-                { " HHH ", "HHHHH", "HHHHH", "HH#HH", "HHHHH", "HHHHH", " HHH " },
+                { " HHH ", "HHHHH", "HHHHH", "HHHHH", " HHH " },
+                { "     ", "  C  ", " CPC ", "  C  ", "     " },
+                { "  C  ", " CPC ", "CPPPC", " CPC ", "  C  " },
+                { " CCC ", "CPPPC", "CPPPC", "CPPPC", " CCC " },
+                { "  C  ", " CPC ", "CPPPC", " CPC ", "  C  " },
+                { "     ", "  C  ", " CPC ", "  C  ", "     " },
+                { " HHH ", "HHHHH", "HH#HH", "HHHHH", " HHH " },
         })
                 .key('C', plasmaCasing, null)
                 .key('P', plasmaPipe, null)
