@@ -83,6 +83,7 @@ public class MultiblockMachines {
     public static MachineDefinition<NuclearReactorMultiblockBlockEntity> NUCLEAR_REACTOR;
     public static MachineDefinition<LargeTankMultiblockBlockEntity> LARGE_TANK;
     public static MachineDefinition<FusionReactorBlockEntity> FUSION_REACTOR;
+    public static MachineDefinition<HyperdriveBlockEntity> HYPERDRIVE;
     public static MachineDefinition<GeneratorMultiblockBlockEntity> PLASMA_TURBINE;
 
     private static SimpleMember invarCasings;
@@ -531,6 +532,11 @@ public class MultiblockMachines {
 
     }
 
+    private static void hyperdrive() {
+        HYPERDRIVE = MachineRegistrationHelper.registerMachine("Hyperdrive", "hyperdrive", HyperdriveBlockEntity::new);
+        HyperdriveBlockEntity.registerReiShape();
+    }
+
     private static void plasmaTurbine() {
         ShapeTemplate plasmaTurbineShape = largeTurbineShape(MachineCasings.PLASMA_HANDLING_IRIDIUM,
                 plasmaHandlingIridium, iridiumPipe);
@@ -587,6 +593,7 @@ public class MultiblockMachines {
         nuclearReactor();
         largeTank();
         fusionReactor();
+        hyperdrive();
         plasmaTurbine();
 
         clientInit();
@@ -686,6 +693,8 @@ public class MultiblockMachines {
         new Rei("Fusion Reactor", "fusion_reactor", MIMachineRecipeTypes.FUSION_REACTOR, new ProgressBar.Params(66, 33, "arrow"))
                 .fluids(inputs -> inputs.addSlots(26, 35, 2, 1), outputs -> outputs.addSlots(92, 35, 3, 1))
                 .register();
+
+        MachineRegistrationHelper.addMachineModel("hyperdrive", "steam_turbine", CableTier.EV.casing, true, false, false);
 
         MachineRegistrationHelper.addMachineModel("plasma_turbine", "steam_turbine",
                 MachineCasings.PLASMA_HANDLING_IRIDIUM, true, false, false);
