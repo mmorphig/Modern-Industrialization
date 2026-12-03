@@ -53,7 +53,6 @@ public class MachineCasingsProvider extends ModelProvider<BlockModelBuilder> {
         imitateBlock(CableTier.MV.casing, MIBlock.ADVANCED_MACHINE_HULL.asBlock());
         imitateBlock(CableTier.HV.casing, MIBlock.TURBO_MACHINE_HULL.asBlock());
         imitateBlock(CableTier.EV.casing, MIBlock.HIGHLY_ADVANCED_MACHINE_HULL.asBlock());
-        imitateBlock(CableTier.SUPERCONDUCTOR.casing, MIBlock.QUANTUM_MACHINE_HULL.asBlock());
         imitateBlock(CableTier.INV.casing, MIBlock.INSANE_MACHINE_HULL.asBlock());
         imitateBlock(CableTier.LUV.casing, MIBlock.LUDICROUS_MACHINE_HULL.asBlock());
         imitateBlock(CableTier.MEV.casing, MIBlock.MEGA_MACHINE_HULL.asBlock());

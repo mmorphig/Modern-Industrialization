@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "modern_industrialization:uiv_superconductor_transformer"
+          "name": "modern_industrialization:lv_superconductor_transformer"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "modern_industrialization:blocks/uiv_superconductor_transformer"
+  "random_sequence": "modern_industrialization:blocks/lv_superconductor_transformer"
 }

@@ -62,7 +62,7 @@ public class MIAEAddon {
             "energy_p2p_tunnel",
             p -> new PartItem<>(new Item.Properties(), EnergyP2PTunnelPart.class, EnergyP2PTunnelPart::new),
             (item, gen) -> {},
-            SortOrder.CABLES.and(CableTier.SUPERCONDUCTOR).and("extra"));
+            SortOrder.CABLES.and(CableTier.MAX).and("extra"));
     public static final List<PipeNetworkType> PIPES = new ArrayList<>();
 
     public static void init(IEventBus modBus) {

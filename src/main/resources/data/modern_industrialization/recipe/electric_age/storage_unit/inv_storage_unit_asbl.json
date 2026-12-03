@@ -11,7 +11,7 @@
       "item" : "modern_industrialization:plutonium_battery"
     },
     "H" :{
-      "item" : "modern_industrialization:quantum_machine_hull"
+      "item" : "modern_industrialization:insane_machine_hull"
     },
     "L": {
       "tag" : "c:plates/battery_alloy"
@@ -19,6 +19,6 @@
 
   },
   "result": {
-    "id": "modern_industrialization:superconductor_storage_unit"
+    "id": "modern_industrialization:inv_storage_unit"
   }
 }

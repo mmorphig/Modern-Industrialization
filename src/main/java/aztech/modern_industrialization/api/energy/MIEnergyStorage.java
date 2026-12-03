@@ -40,7 +40,16 @@ public interface MIEnergyStorage extends ILongEnergyStorage {
             case "mv" -> canConnect(CableTier.MV);
             case "hv" -> canConnect(CableTier.HV);
             case "ev" -> canConnect(CableTier.EV);
-            case "superconductor" -> canConnect(CableTier.SUPERCONDUCTOR);
+            case "inv" -> canConnect(CableTier.INV);
+            case "luv" -> canConnect(CableTier.LUV);
+            case "mev" -> canConnect(CableTier.MEV);
+            case "utv" -> canConnect(CableTier.UTV);
+            case "uhv" -> canConnect(CableTier.UHV);
+            case "uev" -> canConnect(CableTier.UEV);
+            case "uiv" -> canConnect(CableTier.UIV);
+            case "umv" -> canConnect(CableTier.UMV);
+            case "uxv" -> canConnect(CableTier.UXV);
+            case "max" -> canConnect(CableTier.MAX);
             default -> false;
         };
     }

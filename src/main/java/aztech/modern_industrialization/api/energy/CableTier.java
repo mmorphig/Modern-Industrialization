@@ -52,7 +52,7 @@ public final class CableTier implements Comparable<CableTier> {
     public static CableTier MV = new CableTier("mv", "MV", "Medium Voltage", 32 * 4, MIBlockKeys.ADVANCED_MACHINE_HULL);
     public static CableTier HV = new CableTier("hv", "HV", "High Voltage", 32 * 4 * 8, MIBlockKeys.TURBO_MACHINE_HULL);
     public static CableTier EV = new CableTier("ev", "EV", "Extreme Voltage", 32 * 4 * 8 * 8, MIBlockKeys.HIGHLY_ADVANCED_MACHINE_HULL);
-    public static CableTier SUPERCONDUCTOR = new CableTier("superconductor", "SV", "Superconductor", 128000000, MIBlockKeys.QUANTUM_MACHINE_HULL);
+    public static CableTier SUPERCONDUCTOR = new CableTier("superconductor", "SV", "Superconductor", 0, MIBlockKeys.QUANTUM_MACHINE_HULL);
     public static CableTier INV = new CableTier("inv", "InV", "Insane Voltage", 8192L * 4, MIBlockKeys.INSANE_MACHINE_HULL);
     public static CableTier LUV = new CableTier("luv", "LuV", "Ludicrous Voltage", 8192L * 4 * 4, MIBlockKeys.LUDICROUS_MACHINE_HULL);
     public static CableTier MEV = new CableTier("mev", "MeV", "Mega Voltage", 8192L * 4 * 4 * 4, MIBlockKeys.MEGA_MACHINE_HULL);

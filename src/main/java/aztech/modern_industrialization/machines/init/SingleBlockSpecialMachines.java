@@ -96,7 +96,7 @@ public class SingleBlockSpecialMachines {
         addDieselGeneratorModel("hv_diesel_generator", CableTier.HV.casing);
         MachineRegistrationHelper.addMachineModel("configurable_chest", "", MachineCasings.STEEL_CRATE, false, false, false, false);
         MachineRegistrationHelper.addMachineModel("configurable_tank", "", MachineCasings.CONFIGURABLE_TANK, false, false, false, false);
-        MachineRegistrationHelper.addMachineModel("replicator", "replicator", CableTier.SUPERCONDUCTOR.casing, true, false, true, true);
+        MachineRegistrationHelper.addMachineModel("replicator", "replicator", CableTier.MAX.casing, true, false, true, true);
     }
 
     private static void addDieselGeneratorModel(String id, MachineCasing casing) {

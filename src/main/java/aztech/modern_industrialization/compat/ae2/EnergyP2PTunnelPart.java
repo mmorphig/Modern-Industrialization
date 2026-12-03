@@ -100,7 +100,7 @@ public class EnergyP2PTunnelPart extends P2PTunnelPart<EnergyP2PTunnelPart> impl
         if (isOutput()) {
             // Try to push energy to the adjacent block
             var adjacentEnergy = adjacentCapability.find();
-            if (adjacentEnergy == null || !adjacentEnergy.canConnect(CableTier.SUPERCONDUCTOR)) {
+            if (adjacentEnergy == null) {
                 adjacentEnergy = EnergyApi.EMPTY;
             }
 
@@ -178,7 +178,7 @@ public class EnergyP2PTunnelPart extends P2PTunnelPart<EnergyP2PTunnelPart> impl
 
         @Override
         public boolean canConnect(CableTier cableTier) {
-            return cableTier == CableTier.SUPERCONDUCTOR;
+            return true;
         }
     }
 
@@ -219,7 +219,7 @@ public class EnergyP2PTunnelPart extends P2PTunnelPart<EnergyP2PTunnelPart> impl
 
         @Override
         public long getCapacity() {
-            return isActive() ? CableTier.SUPERCONDUCTOR.getMaxTransfer() : 0;
+            return isActive() ? CableTier.MAX.getMaxTransfer() : 0;
         }
 
         @Override
@@ -250,7 +250,7 @@ public class EnergyP2PTunnelPart extends P2PTunnelPart<EnergyP2PTunnelPart> impl
 
         @Override
         public boolean canConnect(CableTier cableTier) {
-            return cableTier == CableTier.SUPERCONDUCTOR;
+            return true;
         }
     }
 }

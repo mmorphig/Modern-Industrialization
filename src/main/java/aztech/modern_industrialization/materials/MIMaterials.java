@@ -594,7 +594,7 @@ public class MIMaterials {
                 .set(MaterialProperty.HARDNESS, VERY_HARD)
                 .set(MaterialProperty.ISOTOPE, new IsotopeFuelParams(0.9, 0.25, 2100, 600, 2000, 9, 0.25))
                 .addParts(BLOCK.of(MaterialBlockSet.GOLD))
-                .addParts(ITEM_PURE_METAL).addParts(BATTERY.of(CableTier.SUPERCONDUCTOR)).addRecipes(StandardRecipes::apply)
+                .addParts(ITEM_PURE_METAL).addParts(BATTERY.of(CableTier.INV)).addRecipes(StandardRecipes::apply)
                 .addRecipes((ctx) -> SmeltingRecipes.applyBlastFurnace(ctx, 128)));
 
         LE_MOX = MaterialRegistry.addMaterial(new MaterialBuilder("LE Mox", "le_mox")
@@ -697,7 +697,7 @@ public class MIMaterials {
                         .set(MaterialProperty.MEAN_RGB, 0x86e3ec)
                         .set(MaterialProperty.HARDNESS, HARD)
                         .addParts(TINY_DUST, DUST, PLATE, INGOT, NUGGET, WIRE, DOUBLE_INGOT, HOT_INGOT).addParts(COIL)
-                        .addParts(CABLE.of(CableTier.SUPERCONDUCTOR)).addRecipes(StandardRecipes::apply)
+                        .addParts(CABLE.of(CableTier.INV)).addRecipes(StandardRecipes::apply)
                         .cancelRecipes("craft/cable", "packer/cable",
                                 "assembler/cable_synthetic_rubber",
                                 "assembler/cable_styrene_rubber"));
