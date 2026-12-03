@@ -54,6 +54,16 @@ public class MachineCasingsProvider extends ModelProvider<BlockModelBuilder> {
         imitateBlock(CableTier.HV.casing, MIBlock.TURBO_MACHINE_HULL.asBlock());
         imitateBlock(CableTier.EV.casing, MIBlock.HIGHLY_ADVANCED_MACHINE_HULL.asBlock());
         imitateBlock(CableTier.SUPERCONDUCTOR.casing, MIBlock.QUANTUM_MACHINE_HULL.asBlock());
+        imitateBlock(CableTier.INV.casing, MIBlock.INSANE_MACHINE_HULL.asBlock());
+        imitateBlock(CableTier.LUV.casing, MIBlock.LUDICROUS_MACHINE_HULL.asBlock());
+        imitateBlock(CableTier.MEV.casing, MIBlock.MEGA_MACHINE_HULL.asBlock());
+        imitateBlock(CableTier.UTV.casing, MIBlock.ULTIMATE_MACHINE_HULL.asBlock());
+        imitateBlock(CableTier.UHV.casing, MIBlock.HIGHLY_ULTIMATE_MACHINE_HULL.asBlock());
+        imitateBlock(CableTier.UEV.casing, MIBlock.EXTREMELY_ULTIMATE_MACHINE_HULL.asBlock());
+        imitateBlock(CableTier.UIV.casing, MIBlock.INSANELY_ULTIMATE_MACHINE_HULL.asBlock());
+        imitateBlock(CableTier.UMV.casing, MIBlock.MEGA_ULTIMATE_MACHINE_HULL.asBlock());
+        imitateBlock(CableTier.UXV.casing, MIBlock.EXTENDED_ULTIMATE_MACHINE_HULL.asBlock());
+        imitateBlock(CableTier.MAX.casing, MIBlock.MAX_MACHINE_HULL.asBlock());
 
         cubeBottomTop(MachineCasings.BRICKED_BRONZE, "block/casings/bricked_bronze", "block/fire_clay_bricks", "block/bronze_machine_casing");
         cubeBottomTop(MachineCasings.BRICKED_STEEL, "block/casings/bricked_steel", "block/fire_clay_bricks", "block/steel_machine_casing");

@@ -37,6 +37,16 @@ public class MIBlockKeys {
     public static final ResourceKey<Block> TURBO_MACHINE_HULL = block("turbo_machine_hull");
     public static final ResourceKey<Block> HIGHLY_ADVANCED_MACHINE_HULL = block("highly_advanced_machine_hull");
     public static final ResourceKey<Block> QUANTUM_MACHINE_HULL = block("quantum_machine_hull");
+    public static final ResourceKey<Block> INSANE_MACHINE_HULL = block("insane_machine_hull");
+    public static final ResourceKey<Block> LUDICROUS_MACHINE_HULL = block("ludicrous_machine_hull");
+    public static final ResourceKey<Block> MEGA_MACHINE_HULL = block("mega_machine_hull");
+    public static final ResourceKey<Block> ULTIMATE_MACHINE_HULL = block("ultimate_machine_hull");
+    public static final ResourceKey<Block> HIGHLY_ULTIMATE_MACHINE_HULL = block("highly_ultimate_machine_hull");
+    public static final ResourceKey<Block> EXTREMELY_ULTIMATE_MACHINE_HULL = block("extremely_ultimate_machine_hull");
+    public static final ResourceKey<Block> INSANELY_ULTIMATE_MACHINE_HULL = block("insanely_ultimate_machine_hull");
+    public static final ResourceKey<Block> MEGA_ULTIMATE_MACHINE_HULL = block("mega_ultimate_machine_hull");
+    public static final ResourceKey<Block> EXTENDED_ULTIMATE_MACHINE_HULL = block("extended_ultimate_machine_hull");
+    public static final ResourceKey<Block> MAX_MACHINE_HULL = block("max_machine_hull");
 
     private static ResourceKey<Block> block(String path) {
         return ResourceKey.create(Registries.BLOCK, MI.id(path));

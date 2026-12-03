@@ -39,10 +39,13 @@ public class HatchRecipesProvider extends MIRecipesProvider {
 
     @Override
     public void buildRecipes(RecipeOutput consumer) {
-        String[] casings = { "bronze", "steel", "basic", "advanced", "turbo", "highly_advanced", "quantum" };
-        String[] tanks = { "bronze", "steel", "", "aluminum", "stainless_steel", "titanium", "" };
-        String[] cables = { "", "", "tin", "electrum", "aluminum", "annealed_copper", "superconductor" };
-        String[] voltage = { "", "", "lv", "mv", "hv", "ev", "superconductor" };
+        String[] casings = { "bronze", "steel", "basic", "advanced", "turbo", "highly_advanced", "quantum", "insane", "ludicrous", "mega",
+                "ultimate", "highly_ultimate", "extremely_ultimate", "insanely_ultimate", "mega_ultimate", "extended_ultimate", "max" };
+        String[] tanks = { "bronze", "steel", "", "aluminum", "stainless_steel", "titanium", "", "quantum", "quantum", "quantum", "quantum",
+                "quantum", "quantum", "quantum", "quantum", "quantum", "quantum" };
+        String[] cables = { "", "", "tin", "electrum", "aluminum", "annealed_copper", "", "superconductor", "superconductor", "superconductor",
+                "superconductor", "superconductor", "superconductor", "superconductor", "superconductor", "superconductor", "superconductor" };
+        String[] voltage = { "", "", "lv", "mv", "hv", "ev", "", "inv", "luv", "mev", "utv", "uhv", "uev", "uiv", "umv", "uxv", "max" };
 
         for (int i = 0; i < casings.length; i++) {
 

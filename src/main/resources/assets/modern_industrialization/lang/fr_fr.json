@@ -416,8 +416,6 @@
   "block.modern_industrialization.sulfuric_light_fuel": "Fioul léger sulfurique",
   "block.modern_industrialization.sulfuric_naphtha": "Naphta sulfurique",
   "block.modern_industrialization.superconductor_coil": "Bobine supraconductrice",
-  "block.modern_industrialization.superconductor_energy_input_hatch": "Trappe d'entrée d'énergie SV",
-  "block.modern_industrialization.superconductor_energy_output_hatch": "Trappe de sortie d'énergie SV",
   "block.modern_industrialization.superconductor_ev_transformer": "Transformateur SV vers EV",
   "block.modern_industrialization.superconductor_storage_unit": "Unité de stockage SV",
   "block.modern_industrialization.synthetic_oil": "Huile synthétique",

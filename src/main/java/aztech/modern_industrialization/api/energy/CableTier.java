@@ -52,8 +52,23 @@ public final class CableTier implements Comparable<CableTier> {
     public static CableTier MV = new CableTier("mv", "MV", "Medium Voltage", 32 * 4, MIBlockKeys.ADVANCED_MACHINE_HULL);
     public static CableTier HV = new CableTier("hv", "HV", "High Voltage", 32 * 4 * 8, MIBlockKeys.TURBO_MACHINE_HULL);
     public static CableTier EV = new CableTier("ev", "EV", "Extreme Voltage", 32 * 4 * 8 * 8, MIBlockKeys.HIGHLY_ADVANCED_MACHINE_HULL);
-    public static CableTier SUPERCONDUCTOR = new CableTier("superconductor", "SV", "Superconductor", 128000000,
-            MIBlockKeys.QUANTUM_MACHINE_HULL);
+    public static CableTier SUPERCONDUCTOR = new CableTier("superconductor", "SV", "Superconductor", 128000000, MIBlockKeys.QUANTUM_MACHINE_HULL);
+    public static CableTier INV = new CableTier("inv", "InV", "Insane Voltage", 8192L * 4, MIBlockKeys.INSANE_MACHINE_HULL);
+    public static CableTier LUV = new CableTier("luv", "LuV", "Ludicrous Voltage", 8192L * 4 * 4, MIBlockKeys.LUDICROUS_MACHINE_HULL);
+    public static CableTier MEV = new CableTier("mev", "MeV", "Mega Voltage", 8192L * 4 * 4 * 4, MIBlockKeys.MEGA_MACHINE_HULL);
+    public static CableTier UTV = new CableTier("utv", "UtV", "Ultimate Voltage", 8192L * 4 * 4 * 4 * 4, MIBlockKeys.ULTIMATE_MACHINE_HULL);
+    public static CableTier UHV = new CableTier("uhv", "UHV", "Highly Ultimate Voltage", 8192L * 4 * 4 * 4 * 4 * 4,
+            MIBlockKeys.HIGHLY_ULTIMATE_MACHINE_HULL);
+    public static CableTier UEV = new CableTier("uev", "UEV", "Extremely Ultimate Voltage", 8192L * 4 * 4 * 4 * 4 * 4 * 4,
+            MIBlockKeys.EXTREMELY_ULTIMATE_MACHINE_HULL);
+    public static CableTier UIV = new CableTier("uiv", "UIV", "Insanely Ultimate Voltage", 8192L * 4 * 4 * 4 * 4 * 4 * 4 * 4,
+            MIBlockKeys.INSANELY_ULTIMATE_MACHINE_HULL);
+    public static CableTier UMV = new CableTier("umv", "UMV", "Mega Ultimate Voltage", 8192L * 4 * 4 * 4 * 4 * 4 * 4 * 4 * 4,
+            MIBlockKeys.MEGA_ULTIMATE_MACHINE_HULL);
+    public static CableTier UXV = new CableTier("uxv", "UXV", "Extended Ultimate Voltage", 8192L * 4 * 4 * 4 * 4 * 4 * 4 * 4 * 4 * 4,
+            MIBlockKeys.EXTENDED_ULTIMATE_MACHINE_HULL);
+    public static CableTier MAX = new CableTier("max", "MAX", "Maximum Voltage", 8192L * 4 * 4 * 4 * 4 * 4 * 4 * 4 * 4 * 4 * 4,
+            MIBlockKeys.MAX_MACHINE_HULL);
 
     public final String name;
     public final String shortEnglishName;
@@ -185,6 +200,16 @@ public final class CableTier implements Comparable<CableTier> {
         addTier(HV);
         addTier(EV);
         addTier(SUPERCONDUCTOR);
+        addTier(INV);
+        addTier(LUV);
+        addTier(MEV);
+        addTier(UTV);
+        addTier(UHV);
+        addTier(UEV);
+        addTier(UIV);
+        addTier(UMV);
+        addTier(UXV);
+        addTier(MAX);
 
         KubeJSProxy.instance.fireCableTiersEvent();
     }

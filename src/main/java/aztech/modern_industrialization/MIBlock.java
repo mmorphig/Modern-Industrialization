@@ -93,6 +93,16 @@ public class MIBlock {
     public static final BlockDefinition<Block> TURBO_MACHINE_HULL = nonConductorBlock("Turbo Machine Hull", MIBlockKeys.TURBO_MACHINE_HULL.location().getPath());
     public static final BlockDefinition<Block> HIGHLY_ADVANCED_MACHINE_HULL = nonConductorBlock("Highly Advanced Machine Hull", MIBlockKeys.HIGHLY_ADVANCED_MACHINE_HULL.location().getPath());
     public static final BlockDefinition<Block> QUANTUM_MACHINE_HULL = block("Quantum Machine Hull", MIBlockKeys.QUANTUM_MACHINE_HULL.location().getPath(), BlockDefinitionParams.defaultStone().explosionResistance(6000f).dontConductRedstone());
+    public static final BlockDefinition<Block> INSANE_MACHINE_HULL = nonConductorBlock("Insane Machine Hull", MIBlockKeys.INSANE_MACHINE_HULL.location().getPath());
+    public static final BlockDefinition<Block> LUDICROUS_MACHINE_HULL = nonConductorBlock("Ludicrous Machine Hull", MIBlockKeys.LUDICROUS_MACHINE_HULL.location().getPath());
+    public static final BlockDefinition<Block> MEGA_MACHINE_HULL = nonConductorBlock("Mega Machine Hull", MIBlockKeys.MEGA_MACHINE_HULL.location().getPath());
+    public static final BlockDefinition<Block> ULTIMATE_MACHINE_HULL = nonConductorBlock("Ultimate Machine Hull", MIBlockKeys.ULTIMATE_MACHINE_HULL.location().getPath());
+    public static final BlockDefinition<Block> HIGHLY_ULTIMATE_MACHINE_HULL = nonConductorBlock("Highly Ultimate Machine Hull", MIBlockKeys.HIGHLY_ULTIMATE_MACHINE_HULL.location().getPath());
+    public static final BlockDefinition<Block> EXTREMELY_ULTIMATE_MACHINE_HULL = nonConductorBlock("Extremely Ultimate Machine Hull", MIBlockKeys.EXTREMELY_ULTIMATE_MACHINE_HULL.location().getPath());
+    public static final BlockDefinition<Block> INSANELY_ULTIMATE_MACHINE_HULL = nonConductorBlock("Insanely Ultimate Machine Hull", MIBlockKeys.INSANELY_ULTIMATE_MACHINE_HULL.location().getPath());
+    public static final BlockDefinition<Block> MEGA_ULTIMATE_MACHINE_HULL = nonConductorBlock("Mega Ultimate Machine Hull", MIBlockKeys.MEGA_ULTIMATE_MACHINE_HULL.location().getPath());
+    public static final BlockDefinition<Block> EXTENDED_ULTIMATE_MACHINE_HULL = nonConductorBlock("Extended Ultimate Machine Hull", MIBlockKeys.EXTENDED_ULTIMATE_MACHINE_HULL.location().getPath());
+    public static final BlockDefinition<Block> MAX_MACHINE_HULL = nonConductorBlock("Max Machine Hull", MIBlockKeys.MAX_MACHINE_HULL.location().getPath());
 
     public static final BlockDefinition<Block> FUSION_CHAMBER = nonConductorBlock("Fusion Chamber", "fusion_chamber");
     public static final BlockDefinition<Block> INDUSTRIAL_TNT = blockExplosive("Industrial TNT", "industrial_tnt");

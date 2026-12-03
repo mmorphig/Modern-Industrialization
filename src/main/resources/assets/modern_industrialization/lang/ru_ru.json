@@ -416,8 +416,6 @@
   "block.modern_industrialization.sulfuric_light_fuel": "Лёгкое сернистое топливо",
   "block.modern_industrialization.sulfuric_naphtha": "Сернистый лигроин",
   "block.modern_industrialization.superconductor_coil": "Катушка из сверхпроводника",
-  "block.modern_industrialization.superconductor_energy_input_hatch": "Энергетический шлюз ввода сверхвысокого напряжения",
-  "block.modern_industrialization.superconductor_energy_output_hatch": "Энергетический шлюз вывода сверхвысокого напряжения",
   "block.modern_industrialization.superconductor_ev_transformer": "Трансформатор со сверхвысокого на экстремальное напряжение",
   "block.modern_industrialization.superconductor_storage_unit": "Накопитель сверхвысокого напряжения",
   "block.modern_industrialization.synthetic_oil": "Синтетическое масло",
