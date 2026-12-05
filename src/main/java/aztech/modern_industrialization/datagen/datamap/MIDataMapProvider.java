@@ -135,7 +135,12 @@ public class MIDataMapProvider extends DataMapProvider {
         addMachineUpgrade(MIItem.ADVANCED_UPGRADE, 16);
         addMachineUpgrade(MIItem.TURBO_UPGRADE, 64);
         addMachineUpgrade(MIItem.HIGHLY_ADVANCED_UPGRADE, 512);
-        addMachineUpgrade(MIItem.QUANTUM_UPGRADE, 999999999);
+        addMachineUpgrade(MIItem.INCREDIBLE_UPGRADE, 4096);
+        addMachineUpgrade(MIItem.LUDICROUS_UPGRADE, 32768);
+        addMachineUpgrade(MIItem.MEGA_UPGRADE, 262144);
+        addMachineUpgrade(MIItem.ULTIMATE_UPGRADE, 2097152);
+        addMachineUpgrade(MIItem.HIGHLY_ULTIMATE_UPGRADE, 16777216);
+        addMachineUpgrade(MIItem.QUANTUM_UPGRADE, Integer.MAX_VALUE);
     }
 
     private void addMachineUpgrade(ItemDefinition<?> itemDefinition, int extraMaxEu) {

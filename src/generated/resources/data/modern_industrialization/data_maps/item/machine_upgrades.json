@@ -9,11 +9,26 @@
     "modern_industrialization:highly_advanced_upgrade": {
       "extraMaxEu": 512
     },
+    "modern_industrialization:highly_ultimate_upgrade": {
+      "extraMaxEu": 16777216
+    },
+    "modern_industrialization:incredible_upgrade": {
+      "extraMaxEu": 4096
+    },
+    "modern_industrialization:ludicrous_upgrade": {
+      "extraMaxEu": 32768
+    },
+    "modern_industrialization:mega_upgrade": {
+      "extraMaxEu": 262144
+    },
     "modern_industrialization:quantum_upgrade": {
-      "extraMaxEu": 999999999
+      "extraMaxEu": 2147483647
     },
     "modern_industrialization:turbo_upgrade": {
       "extraMaxEu": 64
+    },
+    "modern_industrialization:ultimate_upgrade": {
+      "extraMaxEu": 2097152
     }
   }
 }

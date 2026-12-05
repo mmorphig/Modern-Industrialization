@@ -143,7 +143,12 @@ public final class MIItem {
     public static final ItemDefinition<Item> ADVANCED_UPGRADE = item("Advanced Upgrade", "advanced_upgrade", ITEMS_ORDERED.next());
     public static final ItemDefinition<Item> TURBO_UPGRADE = item("Turbo Upgrade", "turbo_upgrade", (p) -> new Item(p.rarity(Rarity.UNCOMMON)), ITEMS_ORDERED.next());
     public static final ItemDefinition<Item> HIGHLY_ADVANCED_UPGRADE = item("Highly Advanced Upgrade", "highly_advanced_upgrade", (p) -> new Item(p.rarity(Rarity.RARE)), ITEMS_ORDERED.next());
-    public static final ItemDefinition<Item> QUANTUM_UPGRADE = item("Quantum Upgrade", "quantum_upgrade", (p) -> new Item(p.stacksTo(1).rarity(Rarity.RARE)), ITEMS_ORDERED.next());
+    public static final ItemDefinition<Item> INCREDIBLE_UPGRADE = item("Incredible Upgrade", "incredible_upgrade", (p) -> new Item(p.rarity(Rarity.RARE)), ITEMS_ORDERED.next());
+    public static final ItemDefinition<Item> LUDICROUS_UPGRADE = item("Ludicrous Upgrade", "ludicrous_upgrade", (p) -> new Item(p.rarity(Rarity.RARE)), ITEMS_ORDERED.next());
+    public static final ItemDefinition<Item> MEGA_UPGRADE = item("Mega Upgrade", "mega_upgrade", (p) -> new Item(p.rarity(Rarity.RARE)), ITEMS_ORDERED.next());
+    public static final ItemDefinition<Item> ULTIMATE_UPGRADE = item("Ultimate Upgrade", "ultimate_upgrade", (p) -> new Item(p.rarity(Rarity.RARE)), ITEMS_ORDERED.next());
+    public static final ItemDefinition<Item> HIGHLY_ULTIMATE_UPGRADE = item("Highly Ultimate Upgrade", "highly_ultimate_upgrade", (p) -> new Item(p.rarity(Rarity.RARE)), ITEMS_ORDERED.next());
+    public static final ItemDefinition<Item> QUANTUM_UPGRADE = item("Quantum Upgrade", "quantum_upgrade", (p) -> new Item(p.stacksTo(1).rarity(Rarity.EPIC)), ITEMS_ORDERED.next());
 
     // Tools
     public static final ItemDefinition<WrenchItem> WRENCH = itemNoModel("Wrench", "wrench", WrenchItem::new, ITEMS_ORDERED.next());
