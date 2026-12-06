@@ -31,10 +31,13 @@ import aztech.modern_industrialization.compat.rei.machines.ReiMachineRecipes;
 import aztech.modern_industrialization.machines.BEP;
 import aztech.modern_industrialization.machines.MachineBlockEntity;
 import aztech.modern_industrialization.machines.components.ActiveShapeComponent;
+import aztech.modern_industrialization.machines.components.CasingComponent;
 import aztech.modern_industrialization.machines.components.OrientationComponent;
 import aztech.modern_industrialization.machines.components.ShapeValidComponent;
 import aztech.modern_industrialization.machines.gui.MachineGuiParameters;
+import net.minecraft.core.Direction;
 import net.minecraft.world.InteractionHand;
+import net.minecraft.world.ItemInteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.phys.BlockHitResult;
 import org.jspecify.annotations.Nullable;
@@ -46,10 +49,21 @@ public abstract class MultiblockMachineBlockEntity extends MachineBlockEntity {
     public MultiblockMachineBlockEntity(BEP bep, MachineGuiParameters guiParams, OrientationComponent.Params orientationParams) {
         super(bep, guiParams, orientationParams);
         this.shapeValid = new ShapeValidComponent();
-        registerComponents(shapeValid);
+        this.casing = new CasingComponent();
+        registerComponents(shapeValid, casing);
     }
 
     public final ShapeValidComponent shapeValid;
+    protected final CasingComponent casing;
+
+    @Override
+    protected ItemInteractionResult useItemOn(Player player, InteractionHand hand, Direction face) {
+        var result = super.useItemOn(player, hand, face);
+        if (!result.consumesAction()) {
+            result = casing.onUse(this, player, hand);
+        }
+        return result;
+    }
 
     public boolean isShapeValid() {
         return shapeValid.shapeValid;

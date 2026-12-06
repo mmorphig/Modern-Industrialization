@@ -1949,6 +1949,7 @@
   "text.modern_industrialization.RequiresBlockBehind": "Requires block behind machine: %s",
   "text.modern_industrialization.RequiresBlockBelow": "Requires block below machine: %s",
   "text.modern_industrialization.RequiresDimension": "Requires dimension: %s",
+  "text.modern_industrialization.RequiresMachineTier": "Requires machine hull tier: %s",
   "text.modern_industrialization.RequiresSteelHatch0": "Steam Only:",
   "text.modern_industrialization.RequiresSteelHatch1": "- Requires at least one Steel Hatch (Any)",
   "text.modern_industrialization.RequiresUpgrades": "Requires at least +%s of upgrades.",

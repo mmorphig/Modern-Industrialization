@@ -115,7 +115,8 @@ public class ElectricBlastFurnaceBlockEntity extends AbstractElectricCraftingMul
         registerGuiComponent(new SlotPanel(this)
                 .withRedstoneControl(redstoneControl)
                 .withUpgrades(upgrades)
-                .withOverdrive(overdrive));
+                .withOverdrive(overdrive)
+                .withCasing(casing));
 
         var tierComponents = tiers.stream().map(Tier::getDisplayName).toList();
 

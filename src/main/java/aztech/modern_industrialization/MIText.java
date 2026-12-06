@@ -245,6 +245,7 @@ public enum MIText {
     RequiresBlockBehind("Requires block behind machine: %s"),
     RequiresBlockBelow("Requires block below machine: %s"),
     RequiresDimension("Requires dimension: %s"),
+    RequiresMachineTier("Requires machine hull tier: %s"),
     RequiresSteelHatch0("Steam Only:"),
     RequiresSteelHatch1("- Requires at least one Steel Hatch (Any)"),
     RequiresUpgrades("Requires at least +%s of upgrades."),

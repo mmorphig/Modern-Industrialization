@@ -75,7 +75,8 @@ public class NuclearReactorMultiblockBlockEntity extends MultiblockMachineBlockE
         this.isActive = new IsActiveComponent();
         this.redstoneControl = new RedstoneControlComponent();
         registerComponents(activeShape, isActive, efficiencyHistory, redstoneControl);
-        this.registerGuiComponent(new NuclearReactorGui(this::sendData), new SlotPanel(this).withRedstoneControl(redstoneControl));
+        this.registerGuiComponent(new NuclearReactorGui(this::sendData),
+                new SlotPanel(this).withRedstoneControl(redstoneControl).withCasing(casing));
 
         registerGuiComponent(new ShapeSelection(new ShapeSelection.Behavior() {
             @Override

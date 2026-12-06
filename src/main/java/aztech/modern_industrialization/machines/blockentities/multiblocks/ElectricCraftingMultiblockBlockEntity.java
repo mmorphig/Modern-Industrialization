@@ -45,7 +45,8 @@ public class ElectricCraftingMultiblockBlockEntity extends AbstractElectricCraft
         registerGuiComponent(new SlotPanel(this)
                 .withRedstoneControl(redstoneControl)
                 .withUpgrades(upgrades)
-                .withOverdrive(overdrive));
+                .withOverdrive(overdrive)
+                .withCasing(casing));
     }
 
     public ElectricCraftingMultiblockBlockEntity(BEP bep, String name, ShapeTemplate shapeTemplate, MachineRecipeType recipeType) {

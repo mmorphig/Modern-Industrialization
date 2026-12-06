@@ -61,7 +61,7 @@ public class GeneratorMultiblockBlockEntity extends MultiblockMachineBlockEntity
         this.redstoneControl = new RedstoneControlComponent();
 
         this.registerComponents(activeShape, isActiveComponent, fluidConsumer, redstoneControl);
-        registerGuiComponent(new SlotPanel(this).withRedstoneControl(redstoneControl));
+        registerGuiComponent(new SlotPanel(this).withRedstoneControl(redstoneControl).withCasing(casing));
         registerGuiComponent(new GeneratorMultiblockGui(() -> shapeValid.shapeValid, () -> lastEuProduction, fluidConsumer.maxEuProduction));
     }
 

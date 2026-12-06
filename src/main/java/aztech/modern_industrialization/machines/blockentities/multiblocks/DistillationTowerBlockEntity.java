@@ -54,7 +54,8 @@ public class DistillationTowerBlockEntity extends AbstractElectricCraftingMultib
         registerGuiComponent(new SlotPanel(this)
                 .withRedstoneControl(redstoneControl)
                 .withUpgrades(upgrades)
-                .withOverdrive(overdrive));
+                .withOverdrive(overdrive)
+                .withCasing(casing));
 
         registerGuiComponent(new ShapeSelection(new ShapeSelection.Behavior() {
             @Override
