@@ -32,4 +32,11 @@ public class RegisterRecipeTypesEventJS implements KubeEvent {
     public MachineRecipeType register(String type) {
         return MIMachineRecipeTypes.create(type);
     }
+
+    public MachineRecipeType get(String type) {
+        return MIMachineRecipeTypes.getRecipeTypes().stream()
+                .filter(recipeType -> recipeType.getPath().equals(type))
+                .findFirst()
+                .orElse(null);
+    }
 }
